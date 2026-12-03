@@ -30,9 +30,9 @@
 
 <!-- activity -->
 ## 🔥 Activity 🔥
-`2026.07 ~ ing` OSSCA - Apache Zeppelin 멘티
-<br><br>
 `2026.07 ~ ing` SSAFY 16기
+<br><br>
+`2026.07 ~ 2026.10` OSSCA - Apache Zeppelin 멘티
 <br><br>
 `2025.12 ~ 2026.07` 신한투자증권 프로디지털아카데미 7기
 <br><br>
